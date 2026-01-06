@@ -1,0 +1,155 @@
+{
+  "institutions": [
+    {
+      "name": "Royal Fitness Unisex",
+      "type": "gym",
+      "location": "sindhudurg",
+      "tags": [
+        "cardio",
+        "crossfit"
+      ]
+    },
+    {
+      "name": "SRK's Muscle & Fitness Center",
+      "type": "gym",
+      "location": "sindhudurg",
+      "tags": [
+        "strength",
+        "bodybuilding"
+      ]
+    },
+    {
+      "name": "Yash Fitness Studio",
+      "type": "gym",
+      "location": "sindhudurg",
+      "tags": [
+        "crossfit",
+        "abs"
+      ]
+    },
+    {
+      "name": "The Fitness Bar",
+      "type": "gym",
+      "location": "sindhudurg",
+      "tags": [
+        "cardio",
+        "zumba"
+      ]
+    },
+    {
+      "name": "The Power House Hardcore Gym",
+      "type": "gym",
+      "location": "sindhudurg",
+      "tags": [
+        "strength",
+        "personal training"
+      ]
+    },
+    {
+      "name": "Nirvana Gym",
+      "type": "gym",
+      "location": "sindhudurg",
+      "tags": [
+        "unisex",
+        "strength"
+      ]
+    },
+    {
+      "name": "Empire Gym & Fitness",
+      "type": "gym",
+      "location": "sindhudurg",
+      "tags": [
+        "personal training",
+        "flexibility"
+      ]
+    },
+    {
+      "name": "Sarvanje Fitness Gym",
+      "type": "gym",
+      "location": "sindhudurg",
+      "tags": [
+        "strength",
+        "endurance"
+      ]
+    },
+    {
+      "name": "Gear Up Fitness Center",
+      "type": "gym",
+      "location": "sindhudurg",
+      "tags": [
+        "cardio",
+        "strength"
+      ]
+    },
+    {
+      "name": "Herbalife Nutrition Club Dodamarge",
+      "type": "fitness centre",
+      "location": "sindhudurg",
+      "tags": [
+        "nutrition",
+        "wellness"
+      ]
+    },
+    {
+      "name": "Lads Stay Fit Unisex Gym",
+      "type": "gym",
+      "location": "sindhudurg",
+      "tags": [
+        "cardio",
+        "abs"
+      ]
+    },
+    {
+      "name": "Sachin Gymnasium",
+      "type": "gym",
+      "location": "sindhudurg",
+      "tags": [
+        "strength",
+        "weight loss"
+      ]
+    },
+    {
+      "name": "Dream Fitness by ShAd",
+      "type": "gym",
+      "location": "sindhudurg",
+      "tags": [
+        "aerobics",
+        "zumba"
+      ]
+    },
+    {
+      "name": "SR Fitness",
+      "type": "gym",
+      "location": "sindhudurg",
+      "tags": [
+        "strength",
+        "personal training"
+      ]
+    },
+    {
+      "name": "5 Factor Gym",
+      "type": "gym",
+      "location": "sindhudurg",
+      "tags": [
+        "strength",
+        "endurance"
+      ]
+    }
+  ],
+  "types": [
+    "gym",
+    "in",
+    "the"
+  ],
+  "locations": [
+    "sindhudurg",
+    "kudal",
+    "kanakavli",
+    "devgad",
+    "malvan"
+  ],
+  "biases": [
+    "cardio",
+    "bodybuilding"
+  ]
+}
